@@ -2,7 +2,7 @@
 
 I’m a B.Tech Information Technology student at Hindusthan Institute of Technology, Coimbatore (2023–2027). I’m looking for software development internships and opportunities to build web interfaces and creator tools.
 
-[LinkedIn](https://www.linkedin.com/in/reshinth-m) · [GitHub](https://github.com/Reshinth342) · [Résumé source](resume.html)
+[LinkedIn](https://www.linkedin.com/in/reshinth-m) · [GitHub](https://github.com/Reshinth342) · [Download my résumé (PDF)](https://raw.githubusercontent.com/Reshinth342/Reshinth-portfolio/main/Reshinth-M-Resume.pdf) · [Résumé source](resume.html)
 
 ## Selected work
 
