@@ -14,7 +14,7 @@
   <!-- Three.js CDN for 3D WebGL Background & Hero Scene -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
-<body class="page-loading light-theme">
+<body class="light-theme hero-settled">
 
   <!-- BACKGROUND B: Real Portfolio Atmosphere (Evolving Depth & Ambient Light Field) -->
   <div class="light-field-bg" id="lightFieldBg" aria-hidden="true">
@@ -177,21 +177,21 @@
               </p>
               <p class="editorial-education">B.Tech Information Technology · Hindusthan Institute of Technology · 2023–2027</p>
               <div class="editorial-actions" style="flex-wrap:wrap;row-gap:1rem">
-                <button class="editorial-primary" data-target="#frontend-lab">VIEW SELECTED WORK <span aria-hidden="true">↘</span></button>
+                <button class="editorial-primary" data-target="#selected-work">VIEW SELECTED WORK <span aria-hidden="true">↘</span></button>
                 <a class="editorial-text-link" href="resume.html">VIEW RÉSUMÉ ↗</a>
                 <a class="editorial-text-link" href="mailto:Reshinthm7@gmail.com">GET IN TOUCH <span aria-hidden="true">↗</span></a>
               </div>
             </div>
 
-            <figure class="editorial-feature reveal">
-              <a href="https://reshinth342.github.io/HopeRecovery/" target="_blank" rel="noopener noreferrer" aria-label="Open the HopeRecovery project">
-                <img src="images/project-addiction.png" alt="HopeRecovery website interface, a project by Reshinth M" fetchpriority="high" />
-              </a>
-              <figcaption>
-                <span><strong>01</strong> / SELECTED PROJECT</span>
-                <a href="https://reshinth342.github.io/HopeRecovery/" target="_blank" rel="noopener noreferrer">HOPERECOVERY <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
+            <figure class="spot">
+  <div class="spot-kicker">PROJECT SPOTLIGHT <span id="spot-index">01 / 02</span></div>
+  <a id="spot-link" href="https://github.com/Reshinth342/pakka-audio-studio">
+    <img alt="Pakka Audio Studio waveform editor" src="https://raw.githubusercontent.com/Reshinth342/pakka-audio-studio/main/preview.png">
+  </a>
+  <figcaption><a href="https://github.com/Reshinth342/pakka-audio-studio" aria-live="polite">Pakka Audio Studio ↗</a>
+    <button aria-label="Previous project">←</button><button aria-label="Next project">→</button>
+  </figcaption>
+</figure>
           </div>
 
           <nav class="editorial-index" aria-label="Portfolio sections">
@@ -306,7 +306,8 @@
         </div>
 
         <!-- FEATURED PROJECTS SHOWCASE -->
-        <div class="case-studies-container reveal" id="selected-work">
+        <div id="selected-work" role="group" aria-label="Filter projects"><button aria-pressed="true">All work</button><button aria-pressed="false">Products</button><button aria-pressed="false">Web only</button></div>
+<div class="case-studies-container reveal">
           
           <article class="case-study-card tilt-card" data-category="web products">
   <div class="case-study-badge-wrap"><span class="case-study-tag">AUDIO & VIDEO</span><span class="case-study-status">Windows · v1.2</span></div>

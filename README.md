@@ -1,8 +1,36 @@
+![ Reshinth M. ](docs/banner.svg)
+
+![HTML 5](https://img.shields.io/badge/HTML-5-ffad63?style=flat-square) ![CSS responsive](https://img.shields.io/badge/CSS-responsive-ffad63?style=flat-square) ![JavaScript browser](https://img.shields.io/badge/JavaScript-browser-ffad63?style=flat-square)
+
 # Reshinth M · Frontend development and creative tools
 
 I’m a B.Tech Information Technology student at Hindusthan Institute of Technology, Coimbatore (2023–2027). I’m looking for software development internships and opportunities to build web interfaces and creator tools.
 
 [LinkedIn](https://www.linkedin.com/in/reshinth-m) · [GitHub](https://github.com/Reshinth342) · [Download my résumé (PDF)](https://raw.githubusercontent.com/Reshinth342/Reshinth-portfolio/main/Reshinth-M-Resume.pdf) · [Résumé source](resume.html)
+
+**[Watch the walkthrough](docs/demo.gif) · [Download résumé](https://raw.githubusercontent.com/Reshinth342/Reshinth-portfolio/main/Reshinth-M-Resume.pdf) · [Full screenshot](docs/preview.jpg)**
+
+## Walkthrough
+
+Use the spotlight arrows to switch between Pakka Audio Studio and FootyTracker. Filter the work below by product or web project, then open the source or release.
+
+![Animated walkthrough of Reshinth M.](docs/demo.gif)
+
+<details>
+<summary>Desktop screenshot</summary>
+
+![Desktop view of Reshinth M.](docs/preview.jpg)
+
+</details>
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  A[Portfolio] --> B[Project spotlight] --> C[GitHub repositories]
+  A --> D[Selected work] --> E[Windows releases]
+  A --> F[Printable résumé]
+```
 
 ## Selected work
 

@@ -1270,3 +1270,25 @@ if (document.readyState === "complete" || document.readyState === "interactive")
   initCategoryFilters();
   collectGalleryItems();
 }
+;(() => {
+  const spot = document.querySelector('.spot')
+  if (!spot) return
+  const slides = [['pakka-audio-studio','Pakka Audio Studio'],['football-content-agent','FootyTracker']]
+  let current = 0
+  spot.querySelectorAll('button').forEach((button, i) => button.onclick = () => {
+    current = (current + (i ? 1 : -1) + slides.length) % slides.length
+    const [repo, name] = slides[current]
+    spot.querySelectorAll('a').forEach(a => a.href = 'https://github.com/Reshinth342/' + repo)
+    spot.querySelector('img').src = 'https://raw.githubusercontent.com/Reshinth342/' + repo + '/main/preview.png'
+    spot.querySelector('img').alt = name + ' interface'
+    spot.querySelector('figcaption a').textContent = name + ' ↗'
+    spot.querySelector('#spot-index').textContent = '0' + (current + 1) + ' / 02'
+  })
+  const filters = document.querySelectorAll('#selected-work button')
+  filters.forEach((button, i) => button.onclick = () => {
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b === button)))
+    document.querySelectorAll('.case-study-card').forEach(card => {
+      card.hidden = i === 1 ? !card.dataset.category.includes('products') : i === 2 && card.dataset.category !== 'web'
+    })
+  })
+})()
