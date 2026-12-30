@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reshinth M. — Project studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171713;color:#faf9ef;font:16px Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;border:0;background:none;padding:0}a:hover{text-decoration:underline} :focus-visible{outline:4px solid #e83e29;outline-offset:4px}
+header,footer,.line,.controls,.links{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header,footer{padding:22px 4vw}header strong{font-size:23px;letter-spacing:-1.5px}header a{font-weight:bold;font-size:14px}
+.hero{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:2.55;background:#ffdb34;color:#141410;display:flex;align-items:center}
+canvas{position:absolute;width:100%;height:100%;z-index:-1;inset:0}
+.copy{margin-left:5%;position:relative;z-index:2;pointer-events:none}
+.label,.idx,footer{font:700 clamp(11px,1.08vw,17px) Consolas,monospace;letter-spacing:.075em;text-transform:uppercase}
+.label{display:flex;align-items:center;gap:12px}
+.label:before{content:"";width:1em;height:1em;background:currentColor;border-radius:50%}
+h1{margin:1.6vw 0 .5vw;letter-spacing:-.085em;font-size:10.4vw;line-height:.9;font-weight:1000;transform:scaleX(.94);transform-origin:left}
+.copy p{font-size:2.3vw;letter-spacing:-.05em;margin:1vw 0 2.9vw;font-weight:600}
+.open{display:inline-flex;align-items:center;gap:2.2vw;pointer-events:auto;background:#141410;color:#fffceb;border-radius:5vw;font-size:1.65vw;font-weight:700;padding:1vw 1.9vw}
+.open span{color:#ffdb34;font-size:2.1vw}.open:hover{background:#2435dd}
+.portrait{position:absolute;right:6%;bottom:-48%;width:42%;transform:rotate(-5deg);transition:transform .4s;filter:drop-shadow(6px 4px 0 #fffbea) drop-shadow(-5px -4px 0 #fffbea)}
+.portrait img{display:block;width:100%}.portrait:hover{transform:rotate(-2deg) translateY(-1.2%)}
+.burst{position:absolute;width:10%;right:5%;top:10%;animation:spin 28s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{pointer-events:none;position:absolute;bottom:9%;right:4%;padding:.8vw 1.4vw;background:#fffcef;color:#151515;font:bold italic 2vw Georgia;transform:rotate(-9deg);box-shadow:3px 4px #171713}
+footer{color:#d1cfc2}footer a{color:#ffdb34}
+dialog{color:#fffdf2;background:#1e1f20;border:1px solid #53544e;padding:0;border-radius:20px;width:min(1040px,94vw);max-height:94dvh}
+dialog::backdrop{background:#090907a8;backdrop-filter:blur(5px)}
+dialog[open]{animation:enter .36s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(45px) scale(.96)}}
+.line,.controls{padding:16px 24px}.idx{color:#ffdb34}
+.controls button,.line button{display:grid;place-items:center;border:1px solid #77776d;border-radius:50%;height:44px;width:44px;font-size:23px}
+.controls button:hover,.line button:hover{color:#141410;background:#ffdb34}
+.slide{display:grid;grid-template-columns:58% 42%;align-items:center;border-block:1px solid #444}
+.slide img{width:100%;display:block;aspect-ratio:1.6;object-fit:contain;background:#101113}
+.info{padding:26px}h2{font-size:clamp(30px,3.6vw,52px);margin:0;letter-spacing:-.06em;line-height:1}
+.info p{color:#d0d0c9;line-height:1.55}.info a{color:#ffdb34;font-weight:bold}
+#dots{display:flex;gap:10px}#dots span{width:24px;height:5px;background:#555;border-radius:5px}#dots .active{background:#ffdb34}
+@media(max-width:740px){
+ header{padding:17px 4vw}header strong{font-size:19px}.links{gap:12px}header a{font-size:13px}
+ .hero{aspect-ratio:auto;height:148vw;align-items:start}.copy{margin:8vw auto;text-align:center}.label{justify-content:center;font-size:2.8vw}h1{font-size:15vw;transform:none;margin:5vw 0 2vw}.copy p{font-size:4.6vw;margin-bottom:5vw}
+ .open{font-size:4vw;padding:3vw 6vw;border-radius:50px;gap:5vw}.open span{font-size:5vw}
+ .portrait{bottom:-22%;width:87%;right:9%}.tag{font-size:5vw;padding:2vw 3vw}.burst{width:21%;top:47%}
+ footer{font-size:10px;letter-spacing:0}.slide{display:block}.line,.controls{padding:10px 16px}.info{padding:20px}.info p{font-size:15px;margin:10px 0}.slide img{max-height:36vh}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header><strong>RM ✳</strong><nav class="links"><a href="./">Portfolio</a><a href="Reshinth-M-Resume.pdf">Résumé ↗</a><a href="https://github.com/Reshinth342">GitHub ↗</a></nav></header>
+<main class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="copy"><div class="label">Reshinth M &nbsp; / &nbsp; Tamil Nadu, India</div>
+<h1>RESHINTH</h1><p>Developer. Designer. Speaker.</p>
+<button class="open" aria-haspopup="dialog">Explore my projects <span>↗</span></button></div>
+<button class="portrait" aria-label="Open Reshinth’s project gallery" aria-haspopup="dialog"><img src="studio-portrait.webp" alt="Reshinth M in a blue sweatshirt"></button>
+<svg class="burst" viewBox="0 0 100 100" aria-hidden="true"><path stroke="#fb4823" stroke-width="13" d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15"/></svg>
+<div class="tag">Hey, that's me!</div></main>
+<footer><span>01 — 04 &nbsp; / &nbsp; Selected work</span><a href="https://www.linkedin.com/in/reshinth-m">Connect on LinkedIn ↗</a></footer>
+<dialog aria-labelledby="title"><div class="line"><span class="idx"></span><button aria-label="Close gallery" id="close">×</button></div>
+<div class="slide" aria-live="polite"><img id="demo" alt=""><div class="info"><h2 id="title"></h2><p id="note"></p><a id="source">Explore repository ↗</a></div></div>
+<div class="controls"><button id="prev" aria-label="Previous project">←</button><div id="dots" aria-hidden="true"></div><button id="next" aria-label="Next project">→</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s), canvas=$('canvas'),ctx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let phase=0,px=0,py=0
+function draw(){
+ const w=canvas.width,h=canvas.height
+ ctx.clearRect(0,0,w,h)
+ ctx.strokeStyle=w<h?'#30230c30':'#30230c66';ctx.lineWidth=1.8
+ for(let k=0;k<34;k++){
+  ctx.beginPath()
+  for(let i=0;i<=180;i++){
+   const t=i*Math.PI/90, r=1+.105*Math.sin(t*4+phase)+.06*Math.cos(t*3-phase)
+   ctx.lineTo(w*(w<h?.52:.77)+(h*.28+k*h*.012)*r*Math.cos(t)+px*k,h*(w<h?.84:.62)+(h*.44+k*h*.012)*r*Math.sin(t)+py*k)
+  }
+  ctx.closePath();ctx.stroke()
+ }
+}
+function resize(){canvas.width=canvas.clientWidth*1.5;canvas.height=canvas.clientHeight*1.5;draw()}
+resize();window.addEventListener('resize',resize)
+$('.hero').onpointermove=e=>{if(!reduced.matches){px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5}}
+const gallery=$('dialog')
+let last=0
+function animate(now){if(!gallery.open&&!reduced.matches&&now-last>40){last=now;phase+=.016;draw()}requestAnimationFrame(animate)}
+requestAnimationFrame(animate)
+const work=[
+ ['Pakka Audio Studio','pakka-audio-studio','Trim a recording on a waveform, clean up speech and export a finished MP3 from a local Windows workspace.'],
+ ['Future, In Progress','future-in-progress','Compare five possible paths for a daily routine and build a 30-day plan around one small change.'],
+ ['HopeRecovery','HopeRecovery','Explore educational guides and record a private reflection in a browser-based journal.'],
+ ['AI Career Companion','ai-career-companion','Compare your skills with internship listings and find courses to close the gaps.']
+]
+let index=0
+function show(n){
+ index=(n+work.length)%work.length
+ const [name,repo,note]=work[index]
+ $('.idx').textContent='Selected work  /  0'+(index+1)+' of 04'
+ $('#title').textContent=name;$('#note').textContent=note
+ $('#source').href='https://github.com/Reshinth342/'+repo
+ $('#demo').alt=name+' interface'
+ $('#demo').src='https://raw.githubusercontent.com/Reshinth342/'+repo+'/main/'+(index===0?'preview.png':reduced.matches?'docs/preview.jpg':'docs/demo.gif')
+ $('#dots').innerHTML=work.map((_,i)=>'<span class="'+(i===index?'active':'')+'"></span>').join('')
+}
+function enter(){show(index);gallery.showModal()}
+$('.portrait').onclick=$('.open').onclick=enter
+$('#next').onclick=()=>show(index+1);$('#prev').onclick=()=>show(index-1)
+$('#close').onclick=()=>gallery.close()
+gallery.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)}
+let start
+gallery.ontouchstart=e=>start=e.touches[0].clientX
+gallery.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(index-Math.sign(dx))}
+if(location.hash==='#work')enter()
+</script></html>
